@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Viktor Santiago Fotso · Cyber Security</title>
-<meta name="description" content="Viktor Michel-Ange Santiago Fotso, MSc Cyber Security student at Lancaster University. Penetration testing, incident investigation and bug bounty research.">
+<meta name="description" content="Viktor Michel-Ange Santiago Fotso, MSc Cyber Security student at Lancaster University. Penetration testing, AI security and bug bounty research.">
 <meta property="og:title" content="Viktor Santiago Fotso · Cyber Security">
-<meta property="og:description" content="MSc Cyber Security student at Lancaster University. Penetration testing, incident investigation and bug bounty research.">
+<meta property="og:description" content="MSc Cyber Security student at Lancaster University. Penetration testing, AI security and bug bounty research.">
 <meta property="og:image" content="https://santiagovmf.github.io/assets/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -198,6 +198,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <li><a href="#projects">Projects</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -216,9 +217,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">MSc Cyber Security · Lancaster University</p>
+        <p class="eyebrow">MSc Cyber Security · Lancaster University · Offensive &amp; AI security</p>
         <h1>Viktor Michel-Ange<br>Santiago Fotso</h1>
-        <p class="lede">Penetration tester and incident investigator in training. <strong>Three internships</strong> across offensive security, incident response and embedded systems, plus active <strong>bug bounty research</strong>. Looking to start as a junior penetration tester or red team operator, with the long-term goal of moving into cyber security consulting.</p>
+        <p class="lede">Penetration tester in training who combines <strong>offensive security with AI</strong>: I have pentested an AI assistant platform, build multi-agent security tooling on LLM APIs and research attack vectors against AI chatbots. <strong>Three internships</strong> and active <strong>bug bounty research</strong>. Looking to start as a junior penetration tester or red team operator from September 2027, with the long-term goal of moving into cyber security consulting.</p>
         <div class="actions">
           <a href="assets/CV_Santiago_Fotso.pdf" class="btn primary" download>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
@@ -246,6 +247,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <h2>Offensive mindset, defensive purpose.</h2>
         <p>I am an MSc Cyber Security student at Lancaster University (NCSC and BCS accredited), after a Bachelor's in Cybersecurity and Ethical Hacking at EFREI and two years of computer engineering at UCAC-ICAM.</p>
         <p>My work so far has focused on <strong>web and infrastructure penetration testing</strong>: scoping, testing, scoring findings with CVSS and writing reports that a client can act on. Alongside that I investigate incidents on Windows and Linux systems, hunt bugs on YesWeHack and HackerOne, and build tooling in Python.</p>
+        <p>I am increasingly focused on <strong>AI security</strong>, in both directions: testing applications built on LLMs, and using AI agents to make security work faster. I am also preparing the <strong>HTB Certified Penetration Testing Specialist (CPTS)</strong>, with the exam planned for May 2027.</p>
         <p>Outside work I compete in CTFs, am a member of LUHack, Lancaster University's hacking society, and play golf and swim competitively.</p>
       </div>
     </div>
@@ -260,20 +262,23 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
           <div><h3>Cybersecurity Analyst · Penetration Testing Intern</h3><div class="org">KION Consulting, Johannesburg</div></div>
           <div class="when">Feb – May 2026</div>
           <ul>
-            <li>Carried out a full penetration test of the company's AI assistant web platform and found 5 vulnerabilities rated CVSS 6.5 to 9.1</li>
-            <li>Wrote the report and presented the remediation plan to the team</li>
+            <li>Carried out a full penetration test of the company's AI assistant web platform and confirmed 5 vulnerabilities rated CVSS 6.5 to 9.1: exposed OpenAPI specification, authentication brute force, unauthenticated agent download, cleartext HTTP and local file inclusion</li>
+            <li>Wrote the full pentest report and presented the findings and remediation plan to company management</li>
+            <li>Developed a multi-agent AI SOC simulation platform and PhishGuard, an LLM-based phishing email classifier</li>
+            <li>Built a Metasploitable 2 exploitation lab reproducing CVE-2011-2523, CVE-2004-2687 and CVE-2010-2075, documented in writing and orally</li>
             <li>Reviewed logs and investigated security incidents on Windows and Linux systems</li>
           </ul>
-          <div class="tags"><span class="tag">Web app pentest</span><span class="tag">Burp Suite</span><span class="tag">CVSS</span><span class="tag">Incident investigation</span></div>
+          <div class="tags"><span class="tag">Web app pentest</span><span class="tag">AI platform</span><span class="tag">Burp Suite</span><span class="tag">CVSS</span><span class="tag">Metasploit</span><span class="tag">Incident investigation</span></div>
         </article>
         <article class="role">
-          <div><h3>Penetration Tester Intern</h3><div class="org">National Agency for ICT (ANTIC), Cameroon</div></div>
+          <div><h3>Penetration Tester Intern</h3><div class="org">National Agency for ICT (ANTIC), CIRT, Cameroon</div></div>
           <div class="when">May – Jul 2025</div>
           <ul>
+            <li>Ran an 8-week antivirus evasion study on a hardened Windows 10 VM against signature-based, behavioural and AI-based defences</li>
             <li>Wrote Python scripts to automate vulnerability scanning and analysis</li>
             <li>Analysed malware behaviour and built phishing simulations in an isolated test environment</li>
           </ul>
-          <div class="tags"><span class="tag">Python</span><span class="tag">Malware analysis</span><span class="tag">Phishing simulation</span></div>
+          <div class="tags"><span class="tag">AV evasion</span><span class="tag">Python</span><span class="tag">Malware analysis</span><span class="tag">Phishing simulation</span></div>
         </article>
         <article class="role">
           <div><h3>Embedded Systems Technician Intern</h3><div class="org">Tagus Drone</div></div>
@@ -294,6 +299,12 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <h2>Projects and security research</h2>
         <div class="cards">
           <div class="card">
+            <div class="kind"><span>Personal project</span><span>AI · Red team</span></div>
+            <h3>AI multi-agent pentest assistant</h3>
+            <p>In development. An orchestrator delegates to phase-specific agents (recon, scanning, enumeration, analysis, reporting). Tools such as Nmap and ffuf run deterministically, while LLM agents handle planning, analysis and report drafting.</p>
+            <div class="tags"><span class="tag">CrewAI</span><span class="tag">Claude API</span><span class="tag">Kali Linux</span><span class="tag">Nmap</span><span class="tag">ffuf</span></div>
+          </div>
+          <div class="card">
             <div class="kind"><span>ANTIC internship</span><span>Red team</span></div>
             <h3>Antivirus evasion research</h3>
             <p>8-week project at ANTIC's CIRT: studied and experimented with antivirus evasion techniques on a hardened, virtualised Windows 10 — obfuscation, packing, encoded PowerShell and steganography — through controlled reverse-shell, infostealer and screenshot-malware cases, then the behavioural and AI-based defences that counter them.</p>
@@ -302,19 +313,19 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
           <div class="card">
             <div class="kind"><span>Research</span><span>2025 – present</span></div>
             <h3>Bug bounty hunting</h3>
-            <p>Vulnerabilities reported on YesWeHack and HackerOne, rated up to CVSS 8.2, including a hardcoded encryption key and exposed API keys.</p>
-            <div class="tags"><span class="tag">YesWeHack</span><span class="tag">HackerOne</span><span class="tag">Responsible disclosure</span></div>
+            <p>Vulnerabilities reported on YesWeHack and HackerOne, rated up to CVSS 8.2, including a hardcoded encryption key and exposed API keys. Research on AI attack vectors and WAF bypasses against a production AI chatbot. Built a Python monitor that tracks new programmes on YesWeHack, HackerOne, Bugcrowd and Intigriti, with Telegram and Discord alerts.</p>
+            <div class="tags"><span class="tag">YesWeHack</span><span class="tag">HackerOne</span><span class="tag">AI chatbots</span><span class="tag">JS analysis</span><span class="tag">mitmproxy</span></div>
           </div>
           <div class="card">
             <div class="kind"><span>KION internship</span><span>Blue team</span></div>
             <h3>AI SOC Platform</h3>
-            <p>SOC simulation platform with multiple AI agents working on security alerts, deployed with Docker Compose.</p>
+            <p>SOC simulation platform with multiple AI agents working on security alerts, with FAISS vector search, deployed with Docker Compose.</p>
             <div class="tags"><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">FAISS</span><span class="tag">Docker Compose</span></div>
           </div>
           <div class="card">
             <div class="kind"><span>KION internship</span><span>Detection</span></div>
             <h3>PhishGuard</h3>
-            <p>Python desktop tool that analyses emails and flags phishing attempts using the OpenAI API.</p>
+            <p>Python desktop tool that analyses emails and flags phishing attempts with an LLM (OpenAI API).</p>
             <div class="tags"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">OpenAI API</span></div>
           </div>
           <div class="card">
@@ -464,6 +475,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <div>
         <h2>Certifications</h2>
         <div class="certs">
+          <div class="cert"><div><b>HTB Certified Penetration Testing Specialist (CPTS)</b><span>Hack The Box · in preparation, exam May 2027</span></div><a aria-disabled="true" style="color:var(--muted)">In progress</a></div>
           <div class="cert"><div><b>NSE 3 Certified in Cybersecurity</b><span>Fortinet · Oct 2026</span></div><a href="assets/certificates/Fortinet_NSE_3_Certified_in_Cybersecurity.pdf" target="_blank" rel="noopener">View ↗</a></div>
           <div class="cert"><div><b>NSE 2 Certified in Cybersecurity</b><span>Fortinet · Oct 2026</span></div><a href="assets/certificates/Fortinet_NSE_2_Certified_in_Cybersecurity.pdf" target="_blank" rel="noopener">View ↗</a></div>
           <div class="cert"><div><b>NSE 1 Certified in Cybersecurity</b><span>Fortinet · Oct 2026</span></div><a href="assets/certificates/Fortinet_NSE_1_Certified_in_Cybersecurity.pdf" target="_blank" rel="noopener">View ↗</a></div>
@@ -490,8 +502,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <div>
         <h2>Toolkit</h2>
         <div class="skills">
-          <div><h3>Security</h3><div class="chips"><span class="chip">Penetration testing</span><span class="chip">Vulnerability assessment</span><span class="chip">CVSS</span><span class="chip">Incident investigation</span><span class="chip">Risk analysis</span><span class="chip">Active Directory</span><span class="chip">Zero Trust</span><span class="chip">Secure development</span></div></div>
-          <div><h3>Tools</h3><div class="chips"><span class="chip">Burp Suite</span><span class="chip">Nmap</span><span class="chip">Metasploit</span><span class="chip">Nuclei</span><span class="chip">mitmproxy</span><span class="chip">Wireshark</span><span class="chip">Kali Linux</span></div></div>
+          <div><h3>Security</h3><div class="chips"><span class="chip">Penetration testing</span><span class="chip">AV evasion</span><span class="chip">Malware analysis</span><span class="chip">Vulnerability assessment</span><span class="chip">CVSS</span><span class="chip">Incident investigation</span><span class="chip">Risk analysis</span><span class="chip">Active Directory</span><span class="chip">Zero Trust</span><span class="chip">Secure development</span></div></div>
+          <div><h3>Tools</h3><div class="chips"><span class="chip">Burp Suite</span><span class="chip">Nmap</span><span class="chip">Metasploit</span><span class="chip">Nuclei</span><span class="chip">ffuf</span><span class="chip">mitmproxy</span><span class="chip">OpenVAS</span><span class="chip">Wireshark</span><span class="chip">Splunk</span><span class="chip">Kali Linux</span></div></div>
+          <div><h3>AI security and engineering</h3><div class="chips"><span class="chip">LLM application testing</span><span class="chip">Multi-agent systems (CrewAI)</span><span class="chip">Claude API</span><span class="chip">OpenAI API</span><span class="chip">Vector search (FAISS)</span><span class="chip">AI-assisted automation</span></div></div>
           <div><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">Bash</span><span class="chip">PowerShell</span><span class="chip">C / C++</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">SQL</span></div></div>
           <div><h3>Networks and systems</h3><div class="chips"><span class="chip">TCP/IP</span><span class="chip">VLANs and ACLs</span><span class="chip">Routing and switching</span><span class="chip">Linux administration</span><span class="chip">Windows administration</span><span class="chip">Docker</span></div></div>
           <div><h3>Languages</h3><div class="chips"><span class="chip">French · native</span><span class="chip">English · C1</span></div></div>
@@ -505,7 +518,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <div class="contact-box">
         <div>
           <h2>Let's talk.</h2>
-          <p>Open to opportunities in cyber security consulting, penetration testing and security operations.</p>
+          <p>Open to junior penetration testing, red team and AI security roles from September 2027.</p>
         </div>
         <div class="links">
           <a href="https://www.linkedin.com/in/viktor-michel-ange-santiago-fotso-31205829b/" target="_blank" rel="noopener"><span class="k">linkedin</span><span class="v">Viktor Santiago Fotso ↗</span></a>
